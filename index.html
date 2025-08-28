@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spin Wheel</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="header">
+        <h1>Lucky Spin Wheel</h1>
+        <p>Spin to win amazing prizes!</p>
+      </div>
+      
+      <div class="container">
+        <div class="wheel-container">
+          <canvas id="wheel"></canvas>
+          <div class="wheel-center">
+            <button id="spin-btn">
+              <span class="spinner-text">SPIN</span>
+              <div class="spinner-circle"></div>
+            </button>
+          </div>
+          <div class="pointer-container">
+            <div class="pointer"></div>
+          </div>
+        </div>
+        
+        <div class="stats-container">
+          <div class="stat-box">
+            <span class="stat-label">Last Result</span>
+            <span id="last-result" class="stat-value">-</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Spins Today</span>
+            <span id="spin-count" class="stat-value">0</span>
+          </div>
+        </div>
+        
+        <div id="final-value">
+          <p>Click the SPIN button to start!</p>
+        </div>
+      </div>
+      
+      <div class="confetti-container"></div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chartjs-plugin-datalabels/2.1.0/chartjs-plugin-datalabels.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
